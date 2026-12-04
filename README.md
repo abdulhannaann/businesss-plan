@@ -1,1 +1,1 @@
-# businesss-plan
+# businesss-plan is compulsory.
